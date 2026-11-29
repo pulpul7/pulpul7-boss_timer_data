@@ -5,10 +5,10 @@
     "server": "오8",
     "season": "18"
   },
-  "owner": "",
-  "owner_runtime": "",
-  "generation": 47,
-  "phase": "idle",
+  "owner": "12f05e163dd34f3b9d3744466dcca66d",
+  "owner_runtime": "c023105029fe480f94f1a42cdcad5fdc",
+  "generation": 48,
+  "phase": "joining",
   "members": {
     "12f05e163dd34f3b9d3744466dcca66d": {
       "name": "듬직",
@@ -90,33 +90,31 @@
       "web_closed_at": 1792054404.9760282
     }
   },
-  "request": "8e060f1babd6426d83c543a247911c42",
-  "receiver": "",
+  "request": "6e3fdc8f99ae4be3b869b2a7bbf00aee",
+  "receiver": "12f05e163dd34f3b9d3744466dcca66d",
   "control_channel": "969555578215075864",
-  "updated": 1795956050.848042,
+  "updated": 1795956053.248198,
   "receiver_runtime": "c023105029fe480f94f1a42cdcad5fdc",
-  "deadline": 1795603921.8588336,
+  "deadline": 1795956083.248198,
   "released": true,
   "channel": "1189925955049885808",
   "upload": "대기",
   "previous_owner": [
-    "12f05e163dd34f3b9d3744466dcca66d",
-    "ec94c6b89b724aa8b1a255633159b418",
-    45,
-    "49a05b34bf2943eea29a4734669bd73b"
+    "",
+    "",
+    47,
+    "8e060f1babd6426d83c543a247911c42"
   ],
   "failure": "",
   "failure_request": "",
-  "release_proof": {
-    "kind": "operator_confirmed"
-  },
-  "owner_application_id": "",
-  "owner_bot_user_id": "",
+  "release_proof": {},
+  "owner_application_id": "1542441650746302505",
+  "owner_bot_user_id": "1542441650746302505",
   "query_responder": {},
   "query_routing_generation": 0,
   "web_independent": true,
   "web_transfer": {
-    "request": "8e060f1babd6426d83c543a247911c42",
+    "request": "6e3fdc8f99ae4be3b869b2a7bbf00aee",
     "state": "pending"
   },
   "web_generation": 48,
