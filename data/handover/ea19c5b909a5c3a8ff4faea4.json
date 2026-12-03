@@ -46,7 +46,7 @@
         "message": "웹 서버 종료 완료 · 외부 접근과 주소 갱신을 중지했습니다. 봇과 디코 송출은 유지합니다.",
         "stopped": true
       },
-      "disconnected_at": 1796310013.3835773,
+      "disconnected_at": 1796310015.8010848,
       "web_closed_runtime": "a0ea180a733d4734b4479e29b98c8738",
       "web_closed_at": 1796309876.5885003,
       "web_update_protocol": 1,
@@ -100,7 +100,7 @@
   "request": "b47a2925752a46f0babd48dc0acec486",
   "receiver": "",
   "control_channel": "1544243856525230132",
-  "updated": 1796310013.3835773,
+  "updated": 1796310015.802089,
   "receiver_runtime": "74818ec437de4cdb998777e369f4e7db",
   "deadline": 1796309989.8406281,
   "released": true,
