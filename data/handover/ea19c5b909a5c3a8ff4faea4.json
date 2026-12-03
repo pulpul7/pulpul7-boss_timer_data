@@ -100,7 +100,7 @@
   "request": "0e86e69269974d2c98ad056e74882c91",
   "receiver": "c341709b321e4593b11e9146f5752f6f",
   "control_channel": "1544243856525230132",
-  "updated": 1796309568.435231,
+  "updated": 1796309570.306657,
   "receiver_runtime": "a0ea180a733d4734b4479e29b98c8738",
   "deadline": 1796309594.3866785,
   "released": true,
@@ -129,15 +129,15 @@
   "web_generation": 688,
   "web_standalone": {
     "protocol": 1,
-    "id": "f71fe377397247a88dbee4afc9b6ca81",
+    "id": "e4a99c076e984cefa917e9ab35e9e64f",
     "state": "active",
-    "generation": 687,
+    "generation": 688,
     "owner": "c341709b321e4593b11e9146f5752f6f",
-    "runtime": "03b5ca37177341ff91b6b9d199cac926",
+    "runtime": "a0ea180a733d4734b4479e29b98c8738",
     "guild": "1386707538908676267",
     "server": "오9",
     "season": "18",
-    "started_at": 1793697188.1526368
+    "started_at": 1796309570.306657
   },
   "web_background": {
     "protocol": 1,
@@ -145,12 +145,5 @@
     "runtime": "03b5ca37177341ff91b6b9d199cac926",
     "id": "f71fe377397247a88dbee4afc9b6ca81",
     "valid_until": 1794195475.5835876
-  },
-  "web_operation": {
-    "id": "e4a99c076e984cefa917e9ab35e9e64f",
-    "owner": "c341709b321e4593b11e9146f5752f6f",
-    "runtime": "a0ea180a733d4734b4479e29b98c8738",
-    "web_generation": 688,
-    "expires": 1796309716.484017
   }
 }
