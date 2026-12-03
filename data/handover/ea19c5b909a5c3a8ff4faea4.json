@@ -21,7 +21,7 @@
       "connected_at": 1796314246.3223195,
       "protocol": 3,
       "presence_mode": "event",
-      "seen": 1796314247.9585295,
+      "seen": 1796314280.178846,
       "call": {
         "id": "1556360935944224808",
         "runtime": "6ec7e0e5f7a14dd8bd51b485dab7cc02",
@@ -32,7 +32,7 @@
         "message": "관리자 · 송출 중 (로컬 스케줄 유지 · 동기화는 수동)"
       },
       "web_delegate_protocol": 1,
-      "web_public_available": true,
+      "web_public_available": false,
       "web_recovery_protocol": 1,
       "web_standalone_protocol": 1,
       "web_call": {
@@ -100,7 +100,7 @@
   "request": "00f17c1b95ed441bb5fb6c34b3394e7c",
   "receiver": "",
   "control_channel": "1544243856525230132",
-  "updated": 1796314247.9585295,
+  "updated": 1796314280.178846,
   "receiver_runtime": "93fdbb0fefd74ae890820149d191c367",
   "deadline": 1796314176.9281578,
   "released": true,
