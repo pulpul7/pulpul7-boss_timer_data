@@ -100,7 +100,7 @@
   "request": "9831e5564f6e4c9bb274af102079a390",
   "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1796365351.9889708,
+  "updated": 1796365366.6794107,
   "receiver_runtime": "97a12765fe884343b8952b1009cb3bba",
   "deadline": 1796365360.8306186,
   "released": true,
@@ -158,20 +158,7 @@
     "guild": "1386707538908676267",
     "server": "오9",
     "season": "18",
-    "started_at": 1796365351.9889708,
-    "backup": {
-      "protocol": 1,
-      "id": "d99dfa22f05f4949acc5d978c7933622",
-      "state": "active",
-      "generation": 718,
-      "owner": "c341709b321e4593b11e9146f5752f6f",
-      "runtime": "6f76db1ba4a84b6ab352d11c491f589a",
-      "guild": "1386707538908676267",
-      "server": "오9",
-      "season": "18",
-      "started_at": 1796364475.778351
-    },
-    "trial_deadline": 1796365471.9889708
+    "started_at": 1796365351.9889708
   },
   "web_background": {
     "protocol": 1,
