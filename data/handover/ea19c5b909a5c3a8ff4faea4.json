@@ -100,7 +100,7 @@
   "request": "eab13154048a4a2aa0d4b7baef97a63a",
   "receiver": "c341709b321e4593b11e9146f5752f6f",
   "control_channel": "1544243856525230132",
-  "updated": 1796364028.8140109,
+  "updated": 1796364030.988573,
   "receiver_runtime": "ed3d19a7a80043dfbffab2425f323a37",
   "deadline": 1796364058.8140109,
   "released": true,
@@ -124,7 +124,7 @@
     "state": "pending"
   },
   "web_independent": true,
-  "web_generation": 712,
+  "web_generation": 714,
   "web_standalone": {
     "protocol": 1,
     "id": "d1d00cf8b5964563a6181466e0f63199",
@@ -143,5 +143,12 @@
     "runtime": "9999700a196f45d08f09d9bb83459092",
     "id": "d1d00cf8b5964563a6181466e0f63199",
     "valid_until": 1796363959.623745
+  },
+  "web_operation": {
+    "id": "ba9eda28af0046a094877db9309ecbb5",
+    "owner": "c341709b321e4593b11e9146f5752f6f",
+    "runtime": "ed3d19a7a80043dfbffab2425f323a37",
+    "web_generation": 714,
+    "expires": 1796364180.988573
   }
 }
