@@ -1,13 +1,13 @@
 {
   "appMinVersion": "6.4.8",
   "schemaVersion": "1.0.0",
-  "dataVersion": "2026.12.04.001",
+  "dataVersion": "2026.12.04.002",
   "kind": "schedule",
   "payload": {
     "version": 1,
     "exported_at": {
       "__type__": "datetime",
-      "value": "2026-12-04T15:02:12"
+      "value": "2026-12-04T15:10:11"
     },
     "season_no": "18",
     "season_started_at": "2026-10-01 19:29:00",
@@ -3047,36 +3047,6 @@
         "scheduled_at": {
           "__type__": "datetime",
           "value": "2026-12-04T14:06:24.820062"
-        },
-        "respawn_seconds": 43200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-03T23:49:26.223325"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
-        "raw_name": "바우티",
-        "boss_name": "바우티",
-        "display_name": "바우티",
-        "is_invasion": false,
-        "raw_key": "normal:바우티",
-        "state": "scheduled",
-        "mode": "clock",
-        "day_offset": 1,
-        "day_offset_explicit": false,
-        "clock_hours": 2,
-        "clock_minutes": 9,
-        "clock_seconds": 38,
-        "precision": "second",
-        "source_text": "02:09:38.827375 바우티",
-        "clock_microsecond": 827375,
-        "input_order": 3,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-04T14:09:38.827375"
         },
         "respawn_seconds": 43200,
         "created_at": {
@@ -8770,5 +8740,5 @@
     ],
     "schedule_second_precision_offsets": {}
   },
-  "contentHash": "fb38c9dc9e26be160f5726397ac82f22aa75583c"
+  "contentHash": "6366a939f8cf888c7c7efea6976132ac919f323f"
 }
