@@ -5,10 +5,10 @@
     "server": "오9",
     "season": "18"
   },
-  "owner": "ef9115177ec84ec796aa32d22292ab59",
-  "owner_runtime": "7a2b3317b4e64780be2c3af15766fe09",
-  "generation": 715,
-  "phase": "active",
+  "owner": "",
+  "owner_runtime": "",
+  "generation": 716,
+  "phase": "idle",
   "members": {
     "c341709b321e4593b11e9146f5752f6f": {
       "name": "나츠",
@@ -98,9 +98,9 @@
     }
   },
   "request": "0beb9d7e0c004836a460d61c66602695",
-  "receiver": "ef9115177ec84ec796aa32d22292ab59",
+  "receiver": "",
   "control_channel": "1544243856525230132",
-  "updated": 1796364278.6260738,
+  "updated": 1796364281.9872456,
   "receiver_runtime": "7a2b3317b4e64780be2c3af15766fe09",
   "deadline": 1796364164.7572916,
   "released": true,
@@ -120,8 +120,8 @@
     "runtime": "ed3d19a7a80043dfbffab2425f323a37",
     "request": "0beb9d7e0c004836a460d61c66602695"
   },
-  "owner_application_id": "1318071729083650089",
-  "owner_bot_user_id": "1318071729083650089",
+  "owner_application_id": "",
+  "owner_bot_user_id": "",
   "query_responder": {},
   "query_routing_generation": 0,
   "web_transfer": {
