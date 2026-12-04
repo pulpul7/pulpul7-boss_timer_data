@@ -100,7 +100,7 @@
   "request": "0beb9d7e0c004836a460d61c66602695",
   "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1796364134.7572916,
+  "updated": 1796364136.3594985,
   "receiver_runtime": "7a2b3317b4e64780be2c3af15766fe09",
   "deadline": 1796364164.7572916,
   "released": true,
@@ -126,7 +126,16 @@
   "query_routing_generation": 0,
   "web_transfer": {
     "request": "0beb9d7e0c004836a460d61c66602695",
-    "state": "pending"
+    "state": "failed",
+    "failure_reason": "GitHub API 오류 409: is at 95f73583c8d174e7051ec9f96ca409ce452bba5c but expected d0dd384b6003737275b495a167feef36b29d90f6",
+    "web_state_path": "",
+    "entry": {
+      "id": "오9",
+      "name": "오9",
+      "schedule": "data/schedules/오9.json"
+    },
+    "content_hash": "fb38c9dc9e26be160f5726397ac82f22aa75583c",
+    "source_season": "18"
   },
   "web_independent": true,
   "web_generation": 715,
