@@ -39,9 +39,12 @@
         "id": "16944389420293877190219",
         "runtime": "6f76db1ba4a84b6ab352d11c491f589a",
         "action": "stop",
-        "state": "accepted",
+        "state": "done",
         "expires": 1796365410.721916,
-        "handover_operation": "83ec9b8294ee4a7989f48b8b9ad634bb"
+        "handover_operation": "83ec9b8294ee4a7989f48b8b9ad634bb",
+        "ok": true,
+        "message": "웹 서버 종료 완료 · 외부 접근과 주소 갱신을 중지했습니다. 봇과 디코 송출은 유지합니다.",
+        "stopped": true
       },
       "disconnected_at": 1796364326.7104225,
       "web_closed_runtime": "ed3d19a7a80043dfbffab2425f323a37",
@@ -97,7 +100,7 @@
   "request": "9831e5564f6e4c9bb274af102079a390",
   "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1796365340.721916,
+  "updated": 1796365348.864504,
   "receiver_runtime": "97a12765fe884343b8952b1009cb3bba",
   "deadline": 1796365360.8306186,
   "released": true,
@@ -147,15 +150,13 @@
   "web_generation": 719,
   "web_standalone": {
     "protocol": 1,
-    "id": "d99dfa22f05f4949acc5d978c7933622",
-    "state": "active",
-    "generation": 718,
+    "id": "fafa160d8b21484c85696fc4b48e1372",
+    "state": "stopped",
     "owner": "c341709b321e4593b11e9146f5752f6f",
     "runtime": "6f76db1ba4a84b6ab352d11c491f589a",
     "guild": "1386707538908676267",
     "server": "오9",
-    "season": "18",
-    "started_at": 1796364475.778351
+    "season": "18"
   },
   "web_background": {
     "protocol": 1,
