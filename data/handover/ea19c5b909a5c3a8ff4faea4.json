@@ -5,10 +5,10 @@
     "server": "오9",
     "season": "18"
   },
-  "owner": "c341709b321e4593b11e9146f5752f6f",
-  "owner_runtime": "ed3d19a7a80043dfbffab2425f323a37",
-  "generation": 714,
-  "phase": "requested",
+  "owner": "ef9115177ec84ec796aa32d22292ab59",
+  "owner_runtime": "7a2b3317b4e64780be2c3af15766fe09",
+  "generation": 715,
+  "phase": "joining",
   "members": {
     "c341709b321e4593b11e9146f5752f6f": {
       "name": "나츠",
@@ -100,9 +100,9 @@
   "request": "0beb9d7e0c004836a460d61c66602695",
   "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1796364132.5211012,
+  "updated": 1796364134.7572916,
   "receiver_runtime": "7a2b3317b4e64780be2c3af15766fe09",
-  "deadline": 1796364156.1984744,
+  "deadline": 1796364164.7572916,
   "released": true,
   "channel": "1386707540108251200",
   "upload": "대기",
