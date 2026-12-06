@@ -8,7 +8,7 @@
   "owner": "ef9115177ec84ec796aa32d22292ab59",
   "owner_runtime": "97a12765fe884343b8952b1009cb3bba",
   "generation": 720,
-  "phase": "joining",
+  "phase": "active",
   "members": {
     "c341709b321e4593b11e9146f5752f6f": {
       "name": "나츠",
@@ -100,7 +100,7 @@
   "request": "d1aa71c61efb4dc18217f871d4db151a",
   "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1796584283.7806704,
+  "updated": 1796584287.2796671,
   "receiver_runtime": "97a12765fe884343b8952b1009cb3bba",
   "deadline": 1796584313.7796726,
   "released": true,
