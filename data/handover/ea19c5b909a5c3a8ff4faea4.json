@@ -7,8 +7,8 @@
   },
   "owner": "ef9115177ec84ec796aa32d22292ab59",
   "owner_runtime": "97a12765fe884343b8952b1009cb3bba",
-  "generation": 719,
-  "phase": "active",
+  "generation": 720,
+  "phase": "joining",
   "members": {
     "c341709b321e4593b11e9146f5752f6f": {
       "name": "나츠",
@@ -97,54 +97,31 @@
       "web_refresh_protocol": 1
     }
   },
-  "request": "9831e5564f6e4c9bb274af102079a390",
+  "request": "d1aa71c61efb4dc18217f871d4db151a",
   "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1796365470.6104019,
+  "updated": 1796584283.7806704,
   "receiver_runtime": "97a12765fe884343b8952b1009cb3bba",
-  "deadline": 1796365360.8306186,
+  "deadline": 1796584313.7796726,
   "released": true,
   "channel": "1386707540108251200",
   "upload": "대기",
   "previous_owner": [
-    "c341709b321e4593b11e9146f5752f6f",
-    "6f76db1ba4a84b6ab352d11c491f589a",
-    717,
-    "3e97754fcf0f4d7bb6e17a712eb1d824"
+    "ef9115177ec84ec796aa32d22292ab59",
+    "97a12765fe884343b8952b1009cb3bba",
+    719,
+    "9831e5564f6e4c9bb274af102079a390"
   ],
   "failure": "",
   "failure_request": "",
-  "release_proof": {
-    "kind": "voice_stopped",
-    "client": "c341709b321e4593b11e9146f5752f6f",
-    "runtime": "6f76db1ba4a84b6ab352d11c491f589a",
-    "request": "9831e5564f6e4c9bb274af102079a390"
-  },
+  "release_proof": {},
   "owner_application_id": "1318071729083650089",
   "owner_bot_user_id": "1318071729083650089",
   "query_responder": {},
   "query_routing_generation": 0,
   "web_transfer": {
-    "request": "9831e5564f6e4c9bb274af102079a390",
-    "state": "ready",
-    "failure_reason": "",
-    "web_state_path": "",
-    "entry": {
-      "id": "오9",
-      "name": "오9",
-      "schedule": "data/schedules/오9.json",
-      "bosses": "data/bosses/오9.json",
-      "config": "data/config/오9.json",
-      "notices": "data/notices/오9.json",
-      "scheduleVersion": "2026.12.04.002",
-      "dataVersion": "2026.12.04.002",
-      "scheduleHash": "6366a939f8cf888c7c7efea6976132ac919f323f",
-      "bossConfigVersion": "2026.09.16.006",
-      "bossConfigHash": "130debb265b51ea52eb389e65f3c460ae7f890d3",
-      "updatedAt": "2026-12-04 15:10:11"
-    },
-    "content_hash": "6366a939f8cf888c7c7efea6976132ac919f323f",
-    "source_season": "18"
+    "request": "d1aa71c61efb4dc18217f871d4db151a",
+    "state": "pending"
   },
   "web_independent": true,
   "web_generation": 719,
