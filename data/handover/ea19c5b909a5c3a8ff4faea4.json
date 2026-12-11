@@ -100,7 +100,7 @@
   "request": "554b8e8698b24a1389bc532414e11687",
   "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1797028029.6826537,
+  "updated": 1797028049.107393,
   "receiver_runtime": "c86aa56ac5bf46949c10b9034f2f8fba",
   "deadline": 1797028048.498642,
   "released": true,
@@ -136,5 +136,12 @@
     "server": "오9",
     "season": "18",
     "started_at": 1797028029.6826537
+  },
+  "web_background": {
+    "protocol": 1,
+    "owner": "ef9115177ec84ec796aa32d22292ab59",
+    "runtime": "c86aa56ac5bf46949c10b9034f2f8fba",
+    "id": "2b50fd808b4e4a0cac3045b0952e0b64",
+    "valid_until": 1797028139.107393
   }
 }
