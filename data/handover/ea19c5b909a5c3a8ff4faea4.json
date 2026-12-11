@@ -97,7 +97,7 @@
   "request": "c72c30207467466fbc598017301093bd",
   "receiver": "c341709b321e4593b11e9146f5752f6f",
   "control_channel": "1544243856525230132",
-  "updated": 1797014436.607584,
+  "updated": 1797014439.5128887,
   "receiver_runtime": "7e6106571df34948ab778912ac046be7",
   "deadline": 1797014458.3667254,
   "released": true,
@@ -123,7 +123,25 @@
   "query_routing_generation": 0,
   "web_transfer": {
     "request": "c72c30207467466fbc598017301093bd",
-    "state": "pending"
+    "state": "ready",
+    "failure_reason": "",
+    "web_state_path": "",
+    "entry": {
+      "id": "오9",
+      "name": "오9",
+      "schedule": "data/schedules/오9.json",
+      "bosses": "data/bosses/오9.json",
+      "config": "data/config/오9.json",
+      "notices": "data/notices/오9.json",
+      "scheduleVersion": "2026.12.09.003",
+      "dataVersion": "2026.12.09.003",
+      "scheduleHash": "18f3d0159700986d257faaa475db5480262af4c9",
+      "bossConfigVersion": "2026.09.16.006",
+      "bossConfigHash": "130debb265b51ea52eb389e65f3c460ae7f890d3",
+      "updatedAt": "2026-12-12 03:40:31"
+    },
+    "content_hash": "18f3d0159700986d257faaa475db5480262af4c9",
+    "source_season": "18"
   },
   "web_independent": true,
   "web_generation": 723,
