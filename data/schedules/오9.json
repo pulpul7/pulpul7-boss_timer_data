@@ -1,13 +1,13 @@
 {
   "appMinVersion": "6.4.8",
   "schemaVersion": "1.0.0",
-  "dataVersion": "2026.12.16.004",
+  "dataVersion": "2026.12.16.007",
   "kind": "schedule",
   "payload": {
     "version": 1,
     "exported_at": {
       "__type__": "datetime",
-      "value": "2026-12-16T13:01:55"
+      "value": "2026-12-16T13:03:59"
     },
     "season_no": "18",
     "season_started_at": "2026-10-03 09:37:00",
@@ -17067,41 +17067,6 @@
         "note": ""
       },
       {
-        "raw_name": "토르",
-        "boss_name": "토르",
-        "display_name": "토르",
-        "is_invasion": false,
-        "raw_key": "normal:토르",
-        "state": "scheduled",
-        "mode": "clock",
-        "day_offset": 0,
-        "day_offset_explicit": false,
-        "clock_hours": 16,
-        "clock_minutes": 49,
-        "clock_seconds": 34,
-        "precision": "second",
-        "source_text": "16:49:34.447183 토르",
-        "clock_microsecond": 447183,
-        "input_order": 80,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T16:49:34.447183"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T16:49:34.447183"
-        },
-        "cycle_offset_direction": 0,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T13:01:40.999812"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
         "raw_name": "메기르",
         "boss_name": "메기르",
         "display_name": "메기르",
@@ -17691,41 +17656,6 @@
         "created_at": {
           "__type__": "datetime",
           "value": "2026-12-16T12:57:26.960096"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
-        "raw_name": "수르트",
-        "boss_name": "수르트",
-        "display_name": "수르트",
-        "is_invasion": false,
-        "raw_key": "normal:수르트",
-        "state": "scheduled",
-        "mode": "clock",
-        "day_offset": 1,
-        "day_offset_explicit": false,
-        "clock_hours": 5,
-        "clock_minutes": 9,
-        "clock_seconds": 42,
-        "precision": "second",
-        "source_text": "05:09:42.267729 수르트",
-        "clock_microsecond": 267729,
-        "input_order": 89,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-17T05:09:42.267729"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-17T05:09:42.267729"
-        },
-        "cycle_offset_direction": 0,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T13:01:40.999812"
         },
         "alarm_enabled": false,
         "result": "",
@@ -20237,36 +20167,6 @@
         "note": ""
       },
       {
-        "raw_name": "오딘",
-        "boss_name": "오딘",
-        "display_name": "오딘",
-        "is_invasion": false,
-        "raw_key": "normal:오딘",
-        "state": "scheduled",
-        "mode": "duration",
-        "remaining_seconds": 255600,
-        "precision": "hour",
-        "source_text": "오딘 2일 23시간",
-        "input_order": 73,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-19T11:57:00"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-19T11:57:00"
-        },
-        "cycle_offset_direction": 0,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T12:57:54.873386"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
         "raw_name": "헤르가름",
         "boss_name": "헤르가름",
         "display_name": "헤르가름",
@@ -21022,41 +20922,6 @@
         "note": ""
       },
       {
-        "raw_name": "토르",
-        "boss_name": "토르",
-        "display_name": "토르",
-        "is_invasion": false,
-        "raw_key": "normal:토르",
-        "state": "scheduled",
-        "mode": "clock",
-        "day_offset": 0,
-        "day_offset_explicit": false,
-        "clock_hours": 16,
-        "clock_minutes": 49,
-        "clock_seconds": 34,
-        "precision": "second",
-        "source_text": "16:49:34.447183 토르",
-        "clock_microsecond": 447183,
-        "input_order": 80,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-19T16:49:59.447183"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-19T16:49:34.447183"
-        },
-        "cycle_offset_direction": 1,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T13:01:40.999812"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
         "raw_name": "메기르",
         "boss_name": "메기르",
         "display_name": "메기르",
@@ -21646,41 +21511,6 @@
         "created_at": {
           "__type__": "datetime",
           "value": "2026-12-16T12:57:26.960096"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
-        "raw_name": "수르트",
-        "boss_name": "수르트",
-        "display_name": "수르트",
-        "is_invasion": false,
-        "raw_key": "normal:수르트",
-        "state": "scheduled",
-        "mode": "clock",
-        "day_offset": 1,
-        "day_offset_explicit": false,
-        "clock_hours": 5,
-        "clock_minutes": 9,
-        "clock_seconds": 42,
-        "precision": "second",
-        "source_text": "05:09:42.267729 수르트",
-        "clock_microsecond": 267729,
-        "input_order": 89,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-20T05:10:12.267729"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-20T05:09:42.267729"
-        },
-        "cycle_offset_direction": 1,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T13:01:40.999812"
         },
         "alarm_enabled": false,
         "result": "",
@@ -24282,36 +24112,6 @@
         "note": ""
       },
       {
-        "raw_name": "오딘",
-        "boss_name": "오딘",
-        "display_name": "오딘",
-        "is_invasion": false,
-        "raw_key": "normal:오딘",
-        "state": "scheduled",
-        "mode": "duration",
-        "remaining_seconds": 255600,
-        "precision": "hour",
-        "source_text": "오딘 2일 23시간",
-        "input_order": 73,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-22T11:57:30"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-22T11:57:00"
-        },
-        "cycle_offset_direction": 1,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T12:57:54.873386"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
         "raw_name": "라이노르",
         "boss_name": "라이노르",
         "display_name": "라이노르",
@@ -24977,41 +24777,6 @@
         "note": ""
       },
       {
-        "raw_name": "토르",
-        "boss_name": "토르",
-        "display_name": "토르",
-        "is_invasion": false,
-        "raw_key": "normal:토르",
-        "state": "scheduled",
-        "mode": "clock",
-        "day_offset": 0,
-        "day_offset_explicit": false,
-        "clock_hours": 16,
-        "clock_minutes": 49,
-        "clock_seconds": 34,
-        "precision": "second",
-        "source_text": "16:49:34.447183 토르",
-        "clock_microsecond": 447183,
-        "input_order": 80,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-22T16:50:24.447183"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-22T16:49:34.447183"
-        },
-        "cycle_offset_direction": 2,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T13:01:40.999812"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
-      },
-      {
         "raw_name": "메기르",
         "boss_name": "메기르",
         "display_name": "메기르",
@@ -25605,41 +25370,6 @@
         "alarm_enabled": false,
         "result": "",
         "note": ""
-      },
-      {
-        "raw_name": "수르트",
-        "boss_name": "수르트",
-        "display_name": "수르트",
-        "is_invasion": false,
-        "raw_key": "normal:수르트",
-        "state": "scheduled",
-        "mode": "clock",
-        "day_offset": 1,
-        "day_offset_explicit": false,
-        "clock_hours": 5,
-        "clock_minutes": 9,
-        "clock_seconds": 42,
-        "precision": "second",
-        "source_text": "05:09:42.267729 수르트",
-        "clock_microsecond": 267729,
-        "input_order": 89,
-        "scheduled_at": {
-          "__type__": "datetime",
-          "value": "2026-12-23T05:10:42.267729"
-        },
-        "cycle_anchor_at": {
-          "__type__": "datetime",
-          "value": "2026-12-23T05:09:42.267729"
-        },
-        "cycle_offset_direction": 2,
-        "respawn_seconds": 259200,
-        "created_at": {
-          "__type__": "datetime",
-          "value": "2026-12-16T13:01:40.999812"
-        },
-        "alarm_enabled": false,
-        "result": "",
-        "note": ""
       }
     ],
     "schedule_active_entries": [],
@@ -25813,5 +25543,5 @@
     ],
     "schedule_second_precision_offsets": {}
   },
-  "contentHash": "b870db615f2d062f340c1feb780c8ff2555a2370"
+  "contentHash": "6a2b69983987e9a953b2e1ae65bbb2573fbee918"
 }
