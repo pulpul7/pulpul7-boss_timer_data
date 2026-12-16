@@ -5,10 +5,10 @@
     "server": "오9",
     "season": "18"
   },
-  "owner": "",
-  "owner_runtime": "",
-  "generation": 731,
-  "phase": "idle",
+  "owner": "ef9115177ec84ec796aa32d22292ab59",
+  "owner_runtime": "c637a7a1f52f40048711fc372818df79",
+  "generation": 732,
+  "phase": "joining",
   "members": {
     "c341709b321e4593b11e9146f5752f6f": {
       "name": "나츠",
@@ -97,30 +97,30 @@
       "web_refresh_protocol": 1
     }
   },
-  "request": "ebf5c3f9f51c4585ac967d631770629e",
-  "receiver": "",
+  "request": "c36887b29e2a43ce9e09c902dc82edfb",
+  "receiver": "ef9115177ec84ec796aa32d22292ab59",
   "control_channel": "1544243856525230132",
-  "updated": 1797391423.1555314,
-  "receiver_runtime": "4f79ecf6a8c14001aa9ac8f523762e91",
-  "deadline": 1797217789.507967,
+  "updated": 1797393851.9999504,
+  "receiver_runtime": "c637a7a1f52f40048711fc372818df79",
+  "deadline": 1797393881.9999504,
   "released": true,
   "channel": "1386707540108251200",
   "upload": "대기",
   "previous_owner": [
-    "c341709b321e4593b11e9146f5752f6f",
-    "4f79ecf6a8c14001aa9ac8f523762e91",
-    729,
-    "67f66348d7d746da83ed6a6a463a235e"
+    "",
+    "",
+    731,
+    "ebf5c3f9f51c4585ac967d631770629e"
   ],
   "failure": "",
   "failure_request": "",
   "release_proof": {},
-  "owner_application_id": "",
-  "owner_bot_user_id": "",
+  "owner_application_id": "1318071729083650089",
+  "owner_bot_user_id": "1318071729083650089",
   "query_responder": {},
   "query_routing_generation": 0,
   "web_transfer": {
-    "request": "ebf5c3f9f51c4585ac967d631770629e",
+    "request": "c36887b29e2a43ce9e09c902dc82edfb",
     "state": "pending"
   },
   "web_independent": true,
