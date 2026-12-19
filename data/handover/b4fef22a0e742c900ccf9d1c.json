@@ -8,7 +8,7 @@
   "owner": "12f05e163dd34f3b9d3744466dcca66d",
   "owner_runtime": "e8dab240f0364157885983188a456eb6",
   "generation": 53,
-  "phase": "joining",
+  "phase": "active",
   "members": {
     "12f05e163dd34f3b9d3744466dcca66d": {
       "name": "듬직",
@@ -93,7 +93,7 @@
   "request": "3239f109db1c4951acece2130336b980",
   "receiver": "12f05e163dd34f3b9d3744466dcca66d",
   "control_channel": "969555578215075864",
-  "updated": 1797686158.1840675,
+  "updated": 1797686159.518453,
   "receiver_runtime": "e8dab240f0364157885983188a456eb6",
   "deadline": 1797686186.5613499,
   "released": true,
