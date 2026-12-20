@@ -91,7 +91,7 @@
       },
       "web_update_protocol": 1,
       "program_update_protocol": 1,
-      "disconnected_at": 1797811109.233023,
+      "disconnected_at": 1797811111.3864138,
       "web_closed_runtime": "7a2b3317b4e64780be2c3af15766fe09",
       "web_closed_at": 1796364288.0361447,
       "web_refresh_protocol": 1
@@ -100,7 +100,7 @@
   "request": "2c4025597c084c189ce7c18cc4857fe2",
   "receiver": "",
   "control_channel": "1544243856525230132",
-  "updated": 1797811109.2340243,
+  "updated": 1797811111.3864138,
   "receiver_runtime": "c637a7a1f52f40048711fc372818df79",
   "deadline": 1797395494.2855728,
   "released": true,
