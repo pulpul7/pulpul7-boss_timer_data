@@ -93,7 +93,7 @@
   "request": "3f3ed23a2b5940e58f00a7e956b71e0c",
   "receiver": "12f05e163dd34f3b9d3744466dcca66d",
   "control_channel": "969555578215075864",
-  "updated": 1797981084.5842505,
+  "updated": 1797981098.959722,
   "receiver_runtime": "dee7d0fcb9a54373911d4d72225ccccf",
   "deadline": 1797981109.2303538,
   "released": true,
@@ -135,8 +135,8 @@
   "web_background": {
     "protocol": 1,
     "owner": "12f05e163dd34f3b9d3744466dcca66d",
-    "runtime": "e8dab240f0364157885983188a456eb6",
-    "id": "b4d49b00b90b4fd18a7eecef9940e3d5",
-    "valid_until": 1797686265.3131602
+    "runtime": "dee7d0fcb9a54373911d4d72225ccccf",
+    "id": "c0067c52f4544369bee2f4b08b937a76",
+    "valid_until": 1797981188.959722
   }
 }
