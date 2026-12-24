@@ -5,10 +5,10 @@
     "server": "오9",
     "season": "18"
   },
-  "owner": "c341709b321e4593b11e9146f5752f6f",
-  "owner_runtime": "d545bd0371934c48b363eb09206587bf",
-  "generation": 740,
-  "phase": "active",
+  "owner": "",
+  "owner_runtime": "",
+  "generation": 741,
+  "phase": "idle",
   "members": {
     "c341709b321e4593b11e9146f5752f6f": {
       "name": "나츠",
@@ -16,7 +16,7 @@
       "season": "18",
       "application_id": "1318071729083650089",
       "bot_user_id": "1318071729083650089",
-      "online": true,
+      "online": false,
       "runtime": "d545bd0371934c48b363eb09206587bf",
       "connected_at": 1798090246.9228134,
       "protocol": 3,
@@ -46,9 +46,9 @@
         "message": "웹 서버 종료 완료 · 외부 접근과 주소 갱신을 중지했습니다. 봇과 디코 송출은 유지합니다.",
         "stopped": true
       },
-      "disconnected_at": 1797987676.8910334,
-      "web_closed_runtime": "535ad3b0009d48fcb9e9b2f6c2227c96",
-      "web_closed_at": 1797987676.8975558,
+      "disconnected_at": 1798091708.930693,
+      "web_closed_runtime": "d545bd0371934c48b363eb09206587bf",
+      "web_closed_at": 1798091708.9317024,
       "web_update_protocol": 1,
       "program_update_protocol": 1,
       "web_refresh_protocol": 1
@@ -98,9 +98,9 @@
     }
   },
   "request": "5900e8b111954f238bfdf596e89fe808",
-  "receiver": "c341709b321e4593b11e9146f5752f6f",
+  "receiver": "",
   "control_channel": "1544243856525230132",
-  "updated": 1798091576.92665,
+  "updated": 1798091708.9317024,
   "receiver_runtime": "d545bd0371934c48b363eb09206587bf",
   "deadline": 1798091582.0019104,
   "released": true,
@@ -115,8 +115,8 @@
   "failure": "",
   "failure_request": "",
   "release_proof": {},
-  "owner_application_id": "1318071729083650089",
-  "owner_bot_user_id": "1318071729083650089",
+  "owner_application_id": "",
+  "owner_bot_user_id": "",
   "query_responder": {},
   "query_routing_generation": 0,
   "web_transfer": {
